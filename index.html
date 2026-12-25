@@ -581,7 +581,7 @@
       if (moves.length === 1) return moves[0];
 
       const engineColor = chessInstance.turn();
-      const searchDepth = moves.length > 20 ? 3 : 4;
+      const searchDepth = 5;
 
       let bestMove = moves[0];
       let bestScore = -Infinity;
